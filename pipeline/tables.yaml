@@ -1,0 +1,8 @@
+tables:
+  - id: 1993 name: "Number of tourists in apartments by accomodation type, autonomous community and month"
+  - id: 1995 name: "Number of tourists in rular accomodation by accomodation type, autonomous community and month" 
+  - id: 2016 name: "Number of tourists in campsite by accomodation type, autonomous community and month"
+  - id: 2063 name: "Number of tourists in apartments by accomodation type, province and month"
+  - id: 2073 name: "Number of tourists in rular accomodation by accomodation type, province and month"
+  - id: 2074 name: "Number of tourists in hotel by accomodation type, autonomous community, province and month"
+  - id: 9664 name: "Number of tourists in hostel by accomodation type, autonomous community and month"
