@@ -1,0 +1,14 @@
+name: Test INE API
+
+on:
+  workflow_dispatch:   # uruchamianie ręczne przyciskiem
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Zapytanie do API INE
+        run: |
+          curl -sS -f -o out.json -w "HTTP %{http_code}, %{size_download} B\n" \
+            "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/2074?nult=1"
+          head -c 500 out.json
